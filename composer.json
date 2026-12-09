@@ -1,0 +1,12 @@
+{
+    "name": "fed/std-stat",
+    "version": "0.1.0",
+    "type": "ewma-module",
+    "description": "ewma module std-stat",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.5",
+        "fed/ewma": "*",
+        "fed/std": "*"
+    }
+}
